@@ -3,146 +3,173 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Open research software and reproducible Julia and MATLAB implementations by Farshad Rahimi for fault-tolerant control, adaptive dynamic programming, and nonlinear systems.">
-    <meta name="theme-color" content="#071124">
-    <meta property="og:title" content="Research Code in Julia and MATLAB | Farshad Rahimi">
-    <meta property="og:description" content="Explore open, reproducible implementations accompanying research in intelligent control and nonlinear systems.">
+    <meta name="description" content="Open Julia and MATLAB implementations by Farshad Rahimi accompanying published research in fault-tolerant control, adaptive dynamic programming, and nonlinear systems.">
+    <meta name="theme-color" content="#ffffff">
+    <meta property="og:title" content="Research Code | Farshad Rahimi">
+    <meta property="og:description" content="Reproducible Julia and MATLAB implementations accompanying published control engineering papers.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://farshad-rahimi.com/codes.html">
-    <meta property="og:image" content="https://farshad-rahimi.com/images/webots2.jpg">
+    <meta property="og:image" content="https://farshad-rahimi.com/images/farshad-profile.jpg">
     <link rel="canonical" href="https://farshad-rahimi.com/codes.html">
-    <title>Research Code in Julia and MATLAB | Farshad Rahimi</title>
+    <title>Research Code | Farshad Rahimi</title>
     <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Source+Serif+4:wght@500;600&amp;display=swap" rel="stylesheet">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "CollectionPage",
-      "name": "Research Code in Julia and MATLAB",
+      "name": "Research Code",
       "url": "https://farshad-rahimi.com/codes.html",
       "author": {"@type": "Person", "name": "Farshad Rahimi"},
       "about": ["Control engineering", "Fault-tolerant control", "Adaptive dynamic programming", "Julia", "MATLAB"]
     }
     </script>
     <style>
-        :root {
-            --code-ink: #0b132b;
-            --code-muted: #5d6b82;
-            --code-line: #dfe6f1;
-            --code-blue: #2563eb;
-            --code-violet: #7c3aed;
-            --code-green: #047857;
-            --code-surface: #f4f7fb;
+        .code-header {
+            padding-bottom: 28px;
         }
 
-        body { background: var(--code-surface); }
+        .code-header h1 {
+            font-family: 'Source Serif 4', Georgia, serif;
+            font-size: 2.35rem;
+            font-weight: 600;
+            line-height: 1.18;
+            letter-spacing: -0.02em;
+            color: #18181b;
+            margin-bottom: 12px;
+        }
 
-        .code-hero {
+        .code-header p {
+            font-size: 1.06rem;
+            line-height: 1.72;
+            color: #3f3f46;
+            max-width: 680px;
+        }
+
+        .code-filters {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px 22px;
+            border-bottom: 1px solid #eceef2;
+        }
+
+        .code-filter {
             position: relative;
-            overflow: hidden;
-            padding: 150px 20px 82px;
-            color: white;
-            background:
-                radial-gradient(circle at 85% 20%, rgba(96,165,250,.28), transparent 25%),
-                radial-gradient(circle at 10% 100%, rgba(45,212,191,.17), transparent 28%),
-                linear-gradient(135deg, #071124 0%, #10295d 58%, #123b72 100%);
+            padding: 10px 0 12px;
+            border: 0;
+            background: transparent;
+            color: #6b7280;
+            font: inherit;
+            font-size: 0.96rem;
+            cursor: pointer;
+            transition: color 0.15s ease;
         }
 
-        .code-hero::after {
-            content: "</>";
+        .code-filter:hover {
+            color: #18181b;
+        }
+
+        .code-filter.active {
+            color: #18181b;
+            font-weight: 500;
+        }
+
+        .code-filter.active::after {
+            content: "";
             position: absolute;
-            right: 6%;
-            bottom: -48px;
-            color: rgba(255,255,255,.06);
-            font-size: clamp(9rem, 22vw, 19rem);
-            font-weight: 800;
-            letter-spacing: -.12em;
-            pointer-events: none;
+            left: 0;
+            right: 0;
+            bottom: -1px;
+            height: 2px;
+            background: #18181b;
         }
 
-        .code-hero-inner { position: relative; z-index: 1; max-width: 1120px; margin: auto; }
-        .code-eyebrow { margin-bottom: 16px; color: #93c5fd; font-size: .78rem; font-weight: 800; letter-spacing: .16em; }
-        .code-hero h1 { max-width: 820px; margin: 0; font-size: clamp(2.7rem, 7vw, 5.4rem); line-height: 1.01; letter-spacing: -.055em; }
-        .code-lead { max-width: 700px; margin-top: 24px; color: #dbeafe; font-size: 1.12rem; line-height: 1.75; }
-
-        .code-stats { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
-        .code-stat { min-width: 135px; padding: 13px 17px; border: 1px solid rgba(255,255,255,.2); border-radius: 14px; background: rgba(255,255,255,.08); backdrop-filter: blur(10px); }
-        .code-stat strong { display: block; font-size: 1.15rem; }
-        .code-stat span { color: #bfdbfe; font-size: .78rem; }
-
-        .codes-main { max-width: 1120px; margin: auto; padding: 42px 20px 90px; }
-        .codes-toolbar { position: sticky; top: 76px; z-index: 20; display: grid; grid-template-columns: auto minmax(240px, 1fr); gap: 18px; align-items: center; margin-bottom: 28px; padding: 14px; border: 1px solid var(--code-line); border-radius: 18px; background: rgba(255,255,255,.92); box-shadow: 0 12px 35px rgba(11,19,43,.08); backdrop-filter: blur(14px); }
-        .filter-chips { display: flex; flex-wrap: wrap; gap: 8px; }
-        .chip { padding: 9px 14px; border: 1px solid var(--code-line); border-radius: 999px; background: white; color: #374151; font: inherit; font-size: .86rem; font-weight: 700; cursor: pointer; }
-        .chip:hover { border-color: #93c5fd; color: var(--code-blue); }
-        .chip.active { border-color: var(--code-blue); background: var(--code-blue); color: white; }
-        .search-box { display: flex; align-items: center; gap: 10px; padding: 10px 13px; border: 1px solid var(--code-line); border-radius: 12px; background: white; }
-        .search-box i { color: #94a3b8; }
-        .search-input { width: 100%; border: 0; outline: 0; background: transparent; font: inherit; }
-
-        .library-heading { display: flex; justify-content: space-between; gap: 20px; align-items: end; margin: 40px 0 20px; }
-        .library-heading h2 { margin: 0; color: var(--code-ink); font-size: clamp(1.7rem, 4vw, 2.45rem); letter-spacing: -.035em; }
-        .library-heading p { margin: 0; color: var(--code-muted); }
-
-        .papers-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 20px; }
-        .paper-card { display: flex; flex-direction: column; min-width: 0; overflow: hidden; border: 1px solid var(--code-line); border-radius: 22px; background: white; box-shadow: 0 12px 35px rgba(11,19,43,.06); transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease; }
-        .paper-card:hover { transform: translateY(-4px); border-color: #bfdbfe; box-shadow: 0 22px 55px rgba(11,19,43,.11); }
-        .paper-card.featured { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0,1.3fr) minmax(280px,.7fr); background: linear-gradient(135deg,#fff 0%,#eff6ff 100%); }
-        .paper-main { display: flex; flex-direction: column; padding: 26px; }
-        .paper-card.featured .paper-main { padding: 38px; }
-        .paper-side { display: flex; flex-direction: column; justify-content: space-between; padding: 32px; color: white; background: linear-gradient(145deg,#1d4ed8,#6d28d9); }
-        .featured-label { margin-bottom: 22px; font-size: .75rem; font-weight: 800; letter-spacing: .15em; }
-        .paper-topline { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; margin-bottom: 18px; }
-        .badges { display: flex; flex-wrap: wrap; gap: 7px; }
-        .badge { padding: 6px 10px; border-radius: 999px; font-size: .72rem; font-weight: 800; }
-        .badge.julia { color: #5b21b6; background: #ede9fe; }
-        .badge.matlab { color: #9a3412; background: #ffedd5; }
-        .badge.published { color: #065f46; background: #d1fae5; }
-        .badge.review { color: #92400e; background: #fef3c7; }
-        .paper-title { margin: 0 0 15px; color: var(--code-ink); font-size: 1.27rem; line-height: 1.35; letter-spacing: -.02em; }
-        .featured .paper-title { max-width: 760px; font-size: clamp(1.65rem,4vw,2.25rem); }
-        .paper-description { margin: 0 0 22px; color: var(--code-muted); line-height: 1.7; }
-        .paper-meta { display: grid; gap: 10px; margin-top: auto; padding-top: 8px; }
-        .meta-row { display: flex; gap: 10px; align-items: flex-start; color: #475569; font-size: .86rem; }
-        .meta-row i { width: 17px; margin-top: 3px; color: var(--code-blue); text-align: center; }
-        .paper-actions { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 24px; }
-        .code-button { display: inline-flex; align-items: center; gap: 8px; padding: 10px 15px; border: 1px solid var(--code-line); border-radius: 10px; color: var(--code-ink); background: white; text-decoration: none; font-size: .84rem; font-weight: 800; transition: .2s ease; }
-        .code-button:hover { border-color: #93c5fd; color: var(--code-blue); transform: translateY(-1px); }
-        .code-button.primary { border-color: var(--code-blue); color: white; background: var(--code-blue); }
-        .code-button.primary:hover { background: #1d4ed8; color: white; }
-        .feature-list { display: grid; gap: 14px; margin: 28px 0; }
-        .feature-list div { display: flex; gap: 10px; align-items: center; color: #e0e7ff; font-size: .88rem; }
-        .feature-list i { color: #a7f3d0; }
-        .featured-download { align-self: flex-start; border-color: rgba(255,255,255,.25); color: #172554; background: white; }
-        .featured-download:hover { color: #1d4ed8; }
-        .empty-state { display: none; padding: 50px 20px; border: 1px dashed #cbd5e1; border-radius: 18px; color: var(--code-muted); background: white; text-align: center; }
-        .open-note { margin-top: 28px; padding: 18px 20px; border-left: 4px solid var(--code-green); border-radius: 10px; color: #334155; background: #ecfdf5; line-height: 1.65; }
-
-        @media (max-width: 820px) {
-            .codes-toolbar { position: static; grid-template-columns: 1fr; }
-            .papers-grid { grid-template-columns: 1fr; }
-            .paper-card.featured { display: flex; grid-column: auto; }
-            .paper-card.featured .paper-main { padding: 26px; }
-            .library-heading { display: block; }
-            .library-heading p { margin-top: 8px; }
+        .code-filter-count {
+            color: #9ca3af;
+            font-size: 0.88rem;
+            margin-left: 3px;
+            font-variant-numeric: tabular-nums;
         }
 
-        @media (max-width: 520px) {
-            .code-hero { padding-top: 125px; }
-            .code-stat { flex: 1 1 120px; }
-            .filter-chips { display: grid; grid-template-columns: repeat(3,1fr); }
-            .chip { padding-inline: 8px; }
-            .paper-main, .paper-side { padding: 22px; }
-            .code-button { flex: 1 1 auto; justify-content: center; }
+        .code-filter.active .code-filter-count {
+            color: #52525b;
+        }
+
+        .code-list {
+            list-style: none;
+        }
+
+        .code-item {
+            padding: 30px 0;
+            border-bottom: 1px solid #eceef2;
+            scroll-margin-top: 86px;
+        }
+
+        .code-item[hidden] {
+            display: none;
+        }
+
+        .code-item-meta {
+            font-size: 0.9rem;
+            color: #71717a;
+            margin-bottom: 6px;
+        }
+
+        .code-item h2 {
+            font-size: 1.12rem;
+            font-weight: 500;
+            line-height: 1.45;
+            color: #18181b;
+            margin-bottom: 8px;
+        }
+
+        .code-item p {
+            font-size: 1rem;
+            line-height: 1.68;
+            color: #3f3f46;
+            margin-bottom: 12px;
+        }
+
+        .code-item-links {
+            display: flex;
+            flex-wrap: wrap;
+            list-style: none;
+            font-size: 0.94rem;
+        }
+
+        .code-item-links li {
+            display: inline-flex;
+            align-items: center;
+        }
+
+        .code-item-links li + li::before {
+            content: "·";
+            color: #a1a1aa;
+            margin: 0 10px;
+        }
+
+        .code-note {
+            padding-top: 26px;
+            font-size: 0.96rem;
+            line-height: 1.68;
+            color: #52525b;
+        }
+
+        @media (max-width: 700px) {
+            .code-header h1 {
+                font-size: 2.05rem;
+            }
         }
     </style>
 </head>
-<body>
-    <a class="skip-link" href="#code-library">Skip to code library</a>
+<body class="home-page">
+    <a class="skip-link" href="#code-library">Skip to research code</a>
+
     <nav class="navbar" aria-label="Main navigation">
         <div class="nav-container">
-            <a class="nav-logo" href="index.html" aria-label="Farshad Rahimi home"><h2>FR.</h2></a>
+            <a class="nav-logo" href="index.html">Farshad Rahimi</a>
             <ul class="nav-menu">
                 <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
                 <li class="nav-item"><a href="publications.html" class="nav-link">Publications</a></li>
@@ -151,171 +178,96 @@
                 <li class="nav-item"><a href="cv.html" class="nav-link">CV</a></li>
             </ul>
             <button class="hamburger" type="button" aria-label="Open navigation" aria-expanded="false">
-                <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
             </button>
         </div>
     </nav>
 
-    <header class="code-hero">
-        <div class="code-hero-inner">
-            <p class="code-eyebrow">OPEN RESEARCH SOFTWARE</p>
-            <h1>Research code built for reproducibility.</h1>
-            <p class="code-lead">Open Julia and MATLAB implementations accompanying my work in fault-tolerant control, adaptive dynamic programming, nonlinear systems, and learning-based optimization.</p>
-            <div class="code-stats" aria-label="Library summary">
-                <div class="code-stat"><strong>5</strong><span>code packages</span></div>
-                <div class="code-stat"><strong>2</strong><span>languages</span></div>
-                <div class="code-stat"><strong>Open</strong><span>public access</span></div>
-            </div>
-        </div>
-    </header>
+    <main id="code-library" class="home-main">
+        <header class="code-header">
+            <h1>Research Code</h1>
+            <p>Open Julia and MATLAB implementations accompanying my published papers in fault-tolerant control, adaptive dynamic programming, and nonlinear time-delay systems.</p>
+        </header>
 
-    <main id="code-library" class="codes-main">
-        <div class="codes-toolbar" aria-label="Filter research code">
-            <div class="filter-chips">
-                <button class="chip active" type="button" data-filter="all" aria-pressed="true">All</button>
-                <button class="chip" type="button" data-filter="julia" aria-pressed="false">Julia</button>
-                <button class="chip" type="button" data-filter="matlab" aria-pressed="false">MATLAB</button>
-            </div>
-            <label class="search-box" for="codesSearch">
-                <i class="fas fa-search" aria-hidden="true"></i>
-                <input id="codesSearch" class="search-input" type="search" placeholder="Search titles, journals, or topics…">
-            </label>
+        <div class="code-filters" role="group" aria-label="Filter code by language">
+            <button class="code-filter active" type="button" data-filter="all" aria-pressed="true">All <span class="code-filter-count">4</span></button>
+            <button class="code-filter" type="button" data-filter="julia" aria-pressed="false">Julia <span class="code-filter-count">4</span></button>
+            <button class="code-filter" type="button" data-filter="matlab" aria-pressed="false">MATLAB <span class="code-filter-count">1</span></button>
         </div>
 
-        <div class="library-heading">
-            <h2>Code library</h2>
-            <p><span id="resultCount">5</span> reproducible implementations</p>
-        </div>
+        <ol class="code-list">
+            <li id="dynamic-event-triggered" class="code-item" data-languages="julia matlab">
+                <p class="code-item-meta">2025 · <em>Journal of Control and Decision</em> · Julia &amp; MATLAB</p>
+                <h2>Dynamic Event-Triggered Fault-Tolerant Control for Nonlinear Systems via Critic Learning</h2>
+                <p>Simulation source files implementing dynamic event-triggered fault-tolerant control via online critic learning for nonlinear systems.</p>
+                <ul class="code-item-links">
+                    <li><a href="codes/Codes_of_Paper.rar" download>Download code (.rar)</a></li>
+                    <li><a href="https://doi.org/10.1080/23307706.2025.2532018" target="_blank" rel="noopener noreferrer">Paper</a></li>
+                </ul>
+            </li>
 
-        <section class="papers-grid" aria-label="Research software packages">
-            <article id="dynamic-event-triggered" class="paper-card featured" data-languages="julia,matlab">
-                <div class="paper-main">
-                    <div class="paper-topline">
-                        <div class="badges"><span class="badge published">Published</span><span class="badge julia">Julia</span><span class="badge matlab">MATLAB</span></div>
-                    </div>
-                    <h3 class="paper-title">Dynamic Event-Triggered Fault-Tolerant Control for Nonlinear Systems via Critic Learning</h3>
-                    <p class="paper-description">A reproducible implementation of dynamic event-triggered fault-tolerant control using critic learning for nonlinear systems.</p>
-                    <div class="paper-meta">
-                        <div class="meta-row"><i class="fas fa-book-open"></i><span>Journal of Control and Decision · 2025</span></div>
-                        <div class="meta-row"><i class="fas fa-fingerprint"></i><span>DOI: 10.1080/23307706.2025.2532018</span></div>
-                        <div class="meta-row"><i class="fas fa-code-branch"></i><span>Release v1.0 · Julia &amp; MATLAB</span></div>
-                    </div>
-                    <div class="paper-actions">
-                        <a class="code-button" href="https://doi.org/10.1080/23307706.2025.2532018" target="_blank" rel="noopener noreferrer"><i class="fas fa-arrow-up-right-from-square"></i> View paper</a>
-                    </div>
-                </div>
-                <aside class="paper-side">
-                    <div>
-                        <p class="featured-label">FEATURED IMPLEMENTATION</p>
-                        <div class="feature-list">
-                            <div><i class="fas fa-check-circle"></i><span>Simulation-ready source files</span></div>
-                            <div><i class="fas fa-check-circle"></i><span>Public research access</span></div>
-                            <div><i class="fas fa-check-circle"></i><span>Companion paper available</span></div>
-                        </div>
-                    </div>
-                    <a href="codes/Codes_of_Paper.rar" class="code-button featured-download" download><i class="fas fa-download"></i> Download code package</a>
-                </aside>
-            </article>
+            <li id="neural-observer" class="code-item" data-languages="julia">
+                <p class="code-item-meta">2025 · <em>International Journal of Dynamics and Control</em> · Julia</p>
+                <h2>Fault-Tolerant Control for Nonlinear Time-Delay Systems Using Neural Network Observers</h2>
+                <p>Julia implementation of an adaptive neural-network observer and optimal fault-tolerant controller for nonlinear time-delay systems.</p>
+                <ul class="code-item-links">
+                    <li><a href="codes/Julia_codes_Neural_observer.rar" download>Download code (.rar)</a></li>
+                    <li><a href="https://link.springer.com/article/10.1007/s40435-024-01536-y" target="_blank" rel="noopener noreferrer">Paper</a></li>
+                </ul>
+            </li>
 
-            <article id="adp-time-delay" class="paper-card" data-languages="julia">
-                <div class="paper-main">
-                    <div class="paper-topline"><div class="badges"><span class="badge published">Published</span><span class="badge julia">Julia</span></div></div>
-                    <h3 class="paper-title">Adaptive Dynamic Programming-Based Fault-Tolerant Control for Nonlinear Time-Delay Systems</h3>
-                    <p class="paper-description">Julia implementation of adaptive dynamic programming algorithms for fault-tolerant control in nonlinear time-delay systems.</p>
-                    <div class="paper-meta">
-                        <div class="meta-row"><i class="fas fa-book-open"></i><span>Chaos, Solitons &amp; Fractals · 2024</span></div>
-                        <div class="meta-row"><i class="fas fa-code-branch"></i><span>Julia · Simulation package</span></div>
-                    </div>
-                    <div class="paper-actions">
-                        <a class="code-button" href="https://www.sciencedirect.com/science/article/abs/pii/S0960077924010968" target="_blank" rel="noopener noreferrer"><i class="fas fa-arrow-up-right-from-square"></i> View paper</a>
-                        <a class="code-button primary" href="codes/Simulation_Julia_ADP1.rar" download><i class="fas fa-download"></i> Download code</a>
-                    </div>
-                </div>
-            </article>
+            <li id="policy-iteration" class="code-item" data-languages="julia">
+                <p class="code-item-meta">2024 · <em>International Journal of Systems Science</em> · Julia</p>
+                <h2>An Online Fault-Tolerant Control Approach Based on Policy Iteration Algorithm for Nonlinear Time-Delay Systems</h2>
+                <p>Julia implementation of an online policy iteration algorithm for fault-tolerant control of nonlinear systems with time delays.</p>
+                <ul class="code-item-links">
+                    <li><a href="codes/Simulation_Julia_ADP.rar" download>Download code (.rar)</a></li>
+                    <li><a href="https://doi.org/10.1080/00207721.2024.2440785" target="_blank" rel="noopener noreferrer">Paper</a></li>
+                </ul>
+            </li>
 
-            <article id="policy-iteration" class="paper-card" data-languages="julia">
-                <div class="paper-main">
-                    <div class="paper-topline"><div class="badges"><span class="badge published">Published</span><span class="badge julia">Julia</span></div></div>
-                    <h3 class="paper-title">Online Fault-Tolerant Control Based on Policy Iteration for Nonlinear Time-Delay Systems</h3>
-                    <p class="paper-description">Online fault-tolerant control implementation using a policy iteration algorithm for nonlinear systems with time delays.</p>
-                    <div class="paper-meta">
-                        <div class="meta-row"><i class="fas fa-book-open"></i><span>International Journal of Systems Science · 2024</span></div>
-                        <div class="meta-row"><i class="fas fa-fingerprint"></i><span>DOI: 10.1080/00207721.2024.2440785</span></div>
-                    </div>
-                    <div class="paper-actions">
-                        <a class="code-button" href="https://doi.org/10.1080/00207721.2024.2440785" target="_blank" rel="noopener noreferrer"><i class="fas fa-arrow-up-right-from-square"></i> View paper</a>
-                        <a class="code-button primary" href="codes/Simulation_Julia_ADP.rar" download><i class="fas fa-download"></i> Download code</a>
-                    </div>
-                </div>
-            </article>
+            <li id="adp-time-delay" class="code-item" data-languages="julia">
+                <p class="code-item-meta">2024 · <em>Chaos, Solitons &amp; Fractals</em> · Julia</p>
+                <h2>Adaptive Dynamic Programming-Based Fault-Tolerant Control for Nonlinear Time-Delay Systems</h2>
+                <p>Julia simulation package for adaptive dynamic programming-based fault-tolerant control in nonlinear time-delay systems.</p>
+                <ul class="code-item-links">
+                    <li><a href="codes/Simulation_Julia_ADP1.rar" download>Download code (.rar)</a></li>
+                    <li><a href="https://www.sciencedirect.com/science/article/abs/pii/S0960077924010968" target="_blank" rel="noopener noreferrer">Paper</a></li>
+                </ul>
+            </li>
+        </ol>
 
-            <article id="neural-observer" class="paper-card" data-languages="julia">
-                <div class="paper-main">
-                    <div class="paper-topline"><div class="badges"><span class="badge published">Published</span><span class="badge julia">Julia</span></div></div>
-                    <h3 class="paper-title">Fault-Tolerant Control for Nonlinear Time-Delay Systems Using Neural Network Observers</h3>
-                    <p class="paper-description">Neural-network observer implementation for fault-tolerant control of nonlinear time-delay systems.</p>
-                    <div class="paper-meta">
-                        <div class="meta-row"><i class="fas fa-book-open"></i><span>International Journal of Dynamics and Control · 2025</span></div>
-                        <div class="meta-row"><i class="fas fa-fingerprint"></i><span>DOI: 10.1007/s40435-024-01536-y</span></div>
-                    </div>
-                    <div class="paper-actions">
-                        <a class="code-button" href="https://link.springer.com/article/10.1007/s40435-024-01536-y" target="_blank" rel="noopener noreferrer"><i class="fas fa-arrow-up-right-from-square"></i> View paper</a>
-                        <a class="code-button primary" href="codes/Julia_codes_Neural_observer.rar" download><i class="fas fa-download"></i> Download code</a>
-                    </div>
-                </div>
-            </article>
-
-            <article id="chemotherapy" class="paper-card" data-languages="julia,matlab">
-                <div class="paper-main">
-                    <div class="paper-topline"><div class="badges"><span class="badge review">Under review</span><span class="badge julia">Julia</span><span class="badge matlab">MATLAB</span></div></div>
-                    <h3 class="paper-title">Online Critic Learning for Delay-Aware Chemotherapy Drug Dosing Optimization</h3>
-                    <p class="paper-description">Learning-based optimization code for delay-aware chemotherapy dosing with an online critic architecture.</p>
-                    <div class="paper-meta">
-                        <div class="meta-row"><i class="fas fa-flask"></i><span>Scientific Reports · Under review</span></div>
-                        <div class="meta-row"><i class="fas fa-code-branch"></i><span>Julia &amp; MATLAB · Simulation package</span></div>
-                    </div>
-                    <div class="paper-actions">
-                        <a class="code-button primary" href="codes/Final_version_codes.rar" download><i class="fas fa-download"></i> Download code</a>
-                    </div>
-                </div>
-            </article>
-        </section>
-
-        <div id="emptyState" class="empty-state"><i class="fas fa-search"></i><p>No code packages match your search.</p></div>
-        <div class="open-note"><strong>Open research note:</strong> These packages are provided to support reproducibility and academic use. Please cite the associated paper when using an implementation in published work.</div>
+        <p class="code-note">ROS and Webots mobile-robot simulation packages are available under <a href="ros-simulations.html">Robotics Projects</a>. All packages are shared for reproducibility and academic use; please cite the accompanying paper when building on them.</p>
     </main>
 
-    <footer class="footer"><div class="container"><p>&copy; <span id="current-year">2026</span> Farshad Rahimi.</p></div></footer>
+    <footer class="home-footer">
+        <div class="home-footer-inner">
+            <span>&copy; <span id="current-year">2026</span> Farshad Rahimi</span>
+            <a href="mailto:rahimifarshad14@gmail.com">rahimifarshad14@gmail.com</a>
+        </div>
+    </footer>
+
     <script src="script.js"></script>
     <script>
-        const chips = document.querySelectorAll('.chip[data-filter]');
-        const searchInput = document.getElementById('codesSearch');
-        const cards = Array.from(document.querySelectorAll('.paper-card'));
-        const resultCount = document.getElementById('resultCount');
-        const emptyState = document.getElementById('emptyState');
-        let filter = 'all';
+        const buttons = Array.from(document.querySelectorAll('.code-filter'));
+        const items = Array.from(document.querySelectorAll('.code-item'));
 
-        function filterCards() {
-            const query = searchInput.value.trim().toLowerCase();
-            let visible = 0;
-            cards.forEach(card => {
-                const languages = (card.dataset.languages || '').split(',');
-                const matches = (filter === 'all' || languages.includes(filter)) && (!query || card.textContent.toLowerCase().includes(query));
-                card.hidden = !matches;
-                if (matches) visible += 1;
+        buttons.forEach(button => {
+            button.addEventListener('click', () => {
+                const filter = button.dataset.filter;
+                buttons.forEach(btn => {
+                    const active = btn === button;
+                    btn.classList.toggle('active', active);
+                    btn.setAttribute('aria-pressed', String(active));
+                });
+                items.forEach(item => {
+                    const langs = (item.dataset.languages || '').split(' ');
+                    item.hidden = filter !== 'all' && !langs.includes(filter);
+                });
             });
-            resultCount.textContent = visible;
-            emptyState.style.display = visible ? 'none' : 'block';
-        }
-
-        chips.forEach(chip => chip.addEventListener('click', () => {
-            chips.forEach(item => { item.classList.remove('active'); item.setAttribute('aria-pressed','false'); });
-            chip.classList.add('active');
-            chip.setAttribute('aria-pressed','true');
-            filter = chip.dataset.filter;
-            filterCards();
-        }));
-        searchInput.addEventListener('input', filterCards);
+        });
     </script>
 </body>
 </html>
