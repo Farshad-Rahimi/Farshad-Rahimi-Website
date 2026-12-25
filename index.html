@@ -63,8 +63,16 @@
                 </ul>
             </div>
 
-            <div class="home-photo-wrap">
-                <img src="images/farshad-profile.jpg" alt="Farshad Rahimi" class="home-photo" width="810" height="1080">
+            <div class="home-photo-column" data-photo-gallery>
+                <div class="home-photo-wrap">
+                    <img src="images/farshad-profile.jpg" alt="Farshad Rahimi in library" class="home-photo home-photo-library" data-photo-slide width="810" height="1080">
+                    <img src="images/farshad-portrait.jpg" alt="Farshad Rahimi portrait" class="home-photo home-photo-headshot" data-photo-slide width="1024" height="682" hidden>
+                </div>
+                <div class="home-photo-controls" aria-label="Switch portrait photo">
+                    <button type="button" class="home-photo-btn" data-photo-prev aria-label="Previous photo">&#8592;</button>
+                    <span class="home-photo-count" data-photo-count>1 / 2</span>
+                    <button type="button" class="home-photo-btn" data-photo-next aria-label="Next photo">&#8594;</button>
+                </div>
             </div>
         </section>
 
@@ -119,5 +127,27 @@
     </footer>
 
     <script src="script.js"></script>
+    <script>
+        document.querySelectorAll('[data-photo-gallery]').forEach(gallery => {
+            const slides = Array.from(gallery.querySelectorAll('[data-photo-slide]'));
+            const prevBtn = gallery.querySelector('[data-photo-prev]');
+            const nextBtn = gallery.querySelector('[data-photo-next]');
+            const count = gallery.querySelector('[data-photo-count]');
+            if (slides.length < 2 || !prevBtn || !nextBtn || !count) return;
+
+            let index = 0;
+            const show = nextIndex => {
+                index = (nextIndex + slides.length) % slides.length;
+                slides.forEach((img, i) => {
+                    img.hidden = i !== index;
+                });
+                count.textContent = `${index + 1} / ${slides.length}`;
+            };
+
+            prevBtn.addEventListener('click', () => show(index - 1));
+            nextBtn.addEventListener('click', () => show(index + 1));
+            show(0);
+        });
+    </script>
 </body>
 </html>
