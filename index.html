@@ -3,26 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Farshad Rahimi's research portfolio in control engineering, robotics, fault-tolerant control, and multi-agent systems.">
-    <meta name="theme-color" content="#0b132b">
-    <meta property="og:title" content="Farshad Rahimi | Control &amp; Robotics Researcher">
-    <meta property="og:description" content="Research, publications, simulations, and engineering projects in intelligent control and robotics.">
+    <meta name="description" content="Farshad Rahimi — researcher in control engineering, robotics, fault-tolerant control, and multi-agent systems.">
+    <meta name="theme-color" content="#ffffff">
+    <meta property="og:title" content="Farshad Rahimi">
+    <meta property="og:description" content="Research, publications, robotics simulations, and code in control engineering and autonomous systems.">
     <meta property="og:type" content="website">
     <meta property="og:image" content="images/farshad-profile.jpg">
-    <title>Farshad Rahimi | Control &amp; Robotics Researcher</title>
+    <title>Farshad Rahimi</title>
     <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Source+Serif+4:wght@500;600&amp;display=swap" rel="stylesheet">
 </head>
-<body>
+<body class="home-page">
     <a class="skip-link" href="#main-content">Skip to main content</a>
-    <!-- Navigation -->
-    <nav class="navbar">
+
+    <nav class="navbar" aria-label="Main navigation">
         <div class="nav-container">
-            <a class="nav-logo" href="index.html" aria-label="Farshad Rahimi home"><h2>FR.</h2></a>
+            <a class="nav-logo" href="index.html">Farshad Rahimi</a>
             <ul class="nav-menu">
                 <li class="nav-item">
-                    <a href="index.html" class="nav-link active">Home</a>
+                    <a href="index.html" class="nav-link active" aria-current="page">Home</a>
                 </li>
                 <li class="nav-item">
                     <a href="publications.html" class="nav-link">Publications</a>
@@ -45,80 +46,78 @@
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <main id="main-content">
-    <section id="home" class="hero">
-        <div class="hero-container">
-            <div class="hero-content">
-                <p class="hero-eyebrow">CONTROL ENGINEERING · ROBOTICS · INTELLIGENT SYSTEMS</p>
-                <h1 class="hero-title">Researching safer, smarter autonomous systems.</h1>
-                <p class="hero-subtitle">I am Farshad Rahimi, a control and robotics researcher working on fault-tolerant control, distributed estimation, multi-agent systems, and learning-based methods.</p>
-                <div class="hero-buttons">
-                    <a href="publications.html" class="btn btn-primary">Explore publications <span aria-hidden="true">&#8594;</span></a>
-                    <a href="mailto:rahimifarshad14@gmail.com" class="btn btn-secondary">Contact me</a>
-                </div>
-                
-                <!-- Contact Information Box -->
-                <div class="hero-contact-info">
-                    <h3>Research profiles &amp; contact</h3>
-                    <div class="hero-contact-links">
-                        <a href="https://scholar.google.com/citations?hl=en&amp;user=KOzMTRsAAAAJ&amp;view_op=list_works&amp;sortby=pubdate" target="_blank" rel="noopener noreferrer" class="hero-contact-link">
-                            <i class="fas fa-graduation-cap"></i>
-                            Google Scholar Profile
-                        </a>
-                        <a href="mailto:rahimifarshad14@gmail.com" class="hero-contact-link">
-                            <i class="fas fa-envelope"></i>
-                            rahimifarshad14@gmail.com
-                        </a>
-                    </div>
-                </div>
-            </div>
-            <div class="hero-image">
-                <div class="profile-card">
-                    <div class="profile-avatar">
-                        <img src="images/farshad-profile.jpg" alt="Farshad Rahimi" class="profile-image">
-                    </div>
-                    <h3>Farshad Rahimi</h3>
-                    <p>Control &amp; Robotics Researcher</p>
-                    <div class="profile-tags" aria-label="Research areas">
-                        <span>MATLAB</span><span>Julia</span><span>ROS</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+    <main id="main-content" class="home-main">
+        <section class="home-intro" aria-label="Introduction">
+            <div class="home-bio">
+                <h1 class="home-name">Farshad Rahimi</h1>
+                <p class="home-role">Control Engineering &amp; Robotics Researcher</p>
 
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <p class="section-kicker">ABOUT</p>
-            <h2 class="section-title">Engineering resilient intelligent systems</h2>
-            <div class="about-content">
-                <div class="about-text">
-                    <p>I hold an M.Sc. in Electrical Engineering&mdash;Control Systems from Sahand University of Technology and a B.Sc. in Robotics Engineering from Hamedan University of Technology.</p>
-                    <p>My work connects rigorous control theory with practical simulation and implementation. I develop methods for nonlinear systems, networked agents, fault estimation, and autonomous robots using MATLAB, Julia, and ROS.</p>
-                </div>
-                <div class="research-grid">
-                    <article class="research-card"><span>01</span><h3>Fault-tolerant control</h3><p>Observer- and learning-based methods for nonlinear and time-delay systems.</p></article>
-                    <article class="research-card"><span>02</span><h3>Multi-agent systems</h3><p>Distributed estimation, optimization, and coordination over communication networks.</p></article>
-                    <article class="research-card"><span>03</span><h3>Robotics projects</h3><p>Reproducible MATLAB, Julia, ROS, and Webots experiments for autonomous systems.</p></article>
-                </div>
+                <p>I work on control theory and autonomous robotics, focusing on fault-tolerant control, distributed estimation and optimization, multi-agent systems, and safety-critical control using control barrier functions.</p>
+                <p>I hold an M.Sc. in Electrical Engineering (Control Systems) from Sahand University of Technology and a B.Sc. in Robotics Engineering from Hamedan University of Technology. Alongside theoretical analysis, I build reproducible simulations and control implementations in MATLAB, Julia, and ROS&nbsp;2.</p>
+
+                <ul class="home-links" aria-label="Profiles and contact">
+                    <li><a href="https://scholar.google.com/citations?hl=en&amp;user=KOzMTRsAAAAJ&amp;view_op=list_works&amp;sortby=pubdate" target="_blank" rel="noopener noreferrer">Google Scholar</a></li>
+                    <li><a href="https://github.com/Farshad-Rahimi" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                    <li><a href="cv.html">CV</a></li>
+                    <li><a href="mailto:rahimifarshad14@gmail.com">rahimifarshad14@gmail.com</a></li>
+                </ul>
             </div>
-        </div>
-    </section>
+
+            <div class="home-photo-wrap">
+                <img src="images/farshad-profile.jpg" alt="Farshad Rahimi" class="home-photo" width="810" height="1080">
+            </div>
+        </section>
+
+        <section class="home-section" aria-labelledby="research-heading">
+            <h2 id="research-heading">Research Interests</h2>
+            <ul class="home-interests">
+                <li><strong>Fault-tolerant &amp; learning-based control</strong> — observer-based control, adaptive dynamic programming, and critic-learning methods for nonlinear and time-delay systems.</li>
+                <li><strong>Multi-agent systems &amp; estimation</strong> — distributed state and fault estimation, event-triggered schemes, and cooperative optimization over delayed networks.</li>
+                <li><strong>Robotics &amp; safe autonomy</strong> — mobile-robot formation control, control barrier functions, and simulation experiments in ROS&nbsp;2, Webots, MATLAB, and Julia.</li>
+            </ul>
+        </section>
+
+        <section class="home-section" aria-labelledby="publications-heading">
+            <div class="home-section-head">
+                <h2 id="publications-heading">Selected Publications</h2>
+                <a class="home-more-link" href="publications.html">All publications &rarr;</a>
+            </div>
+
+            <ol class="home-pubs">
+                <li>
+                    <span class="home-pub-year">2025</span>
+                    <div class="home-pub-info">
+                        <a class="home-pub-title" href="https://doi.org/10.1080/23307706.2025.2532018" target="_blank" rel="noopener noreferrer">Dynamic Event-Triggered Fault-Tolerant Control for Nonlinear Systems via Critic Learning</a>
+                        <p class="home-pub-meta">Journal of Control and Decision · <a href="codes.html#dynamic-event-triggered">Code</a></p>
+                    </div>
+                </li>
+                <li>
+                    <span class="home-pub-year">2025</span>
+                    <div class="home-pub-info">
+                        <a class="home-pub-title" href="https://doi.org/10.1007/s40435-024-01536-y" target="_blank" rel="noopener noreferrer">Fault-Tolerant Control for Nonlinear Time-Delay Systems Using Neural Network Observers</a>
+                        <p class="home-pub-meta">International Journal of Dynamics and Control · <a href="codes.html#neural-observer">Code</a></p>
+                    </div>
+                </li>
+                <li>
+                    <span class="home-pub-year">2024</span>
+                    <div class="home-pub-info">
+                        <a class="home-pub-title" href="https://doi.org/10.1049/cth2.12595" target="_blank" rel="noopener noreferrer">Estimating Tolerable Communication Delays for Distributed Optimization Problems in Control of Heterogeneous Multi-Agent Systems</a>
+                        <p class="home-pub-meta">IET Control Theory &amp; Applications</p>
+                    </div>
+                </li>
+            </ol>
+
+            <p class="home-note">Simulations and open implementations are available under <a href="ros-simulations.html">Robotics Projects</a> and <a href="codes.html">Research Code</a>.</p>
+        </section>
     </main>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <p>&copy; <span id="current-year">2026</span> Farshad Rahimi.</p>
-            <p>Control engineering · Robotics · Intelligent systems</p>
+    <footer class="home-footer">
+        <div class="home-footer-inner">
+            <span>&copy; <span id="current-year">2026</span> Farshad Rahimi</span>
+            <a href="mailto:rahimifarshad14@gmail.com">rahimifarshad14@gmail.com</a>
         </div>
     </footer>
 
     <script src="script.js"></script>
 </body>
-</html> 
-
-
-
+</html>
