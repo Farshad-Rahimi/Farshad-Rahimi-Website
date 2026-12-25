@@ -28,33 +28,33 @@
     </script>
     <style>
         .page-header-clean {
-            padding-bottom: 30px;
+            padding-bottom: 34px;
         }
 
         .page-header-clean h1 {
             font-family: 'Source Serif 4', Georgia, serif;
-            font-size: 2.35rem;
+            font-size: 2.75rem;
             font-weight: 600;
-            line-height: 1.18;
+            line-height: 1.16;
             letter-spacing: -0.02em;
             color: #18181b;
-            margin-bottom: 12px;
+            margin-bottom: 14px;
         }
 
         .page-header-clean p {
-            font-size: 1.06rem;
+            font-size: 1.2rem;
             line-height: 1.72;
             color: #3f3f46;
-            max-width: 700px;
+            max-width: 780px;
         }
 
         .project-toc {
             display: flex;
             flex-wrap: wrap;
             list-style: none;
-            gap: 6px 0;
-            margin-top: 20px;
-            font-size: 0.96rem;
+            gap: 8px 0;
+            margin-top: 22px;
+            font-size: 1.08rem;
         }
 
         .project-toc li {
@@ -65,35 +65,35 @@
         .project-toc li + li::before {
             content: "·";
             color: #a1a1aa;
-            margin: 0 11px;
+            margin: 0 12px;
         }
 
         .proj-section {
             border-top: 1px solid #eceef2;
-            padding: 40px 0;
+            padding: 44px 0;
             scroll-margin-top: 84px;
         }
 
         .proj-meta {
-            font-size: 0.9rem;
+            font-size: 1rem;
             color: #71717a;
             margin-bottom: 8px;
         }
 
         .proj-section h2 {
-            font-size: 1.35rem;
+            font-size: 1.55rem;
             font-weight: 600;
-            line-height: 1.32;
+            line-height: 1.3;
             letter-spacing: -0.015em;
             color: #18181b;
-            margin-bottom: 14px;
+            margin-bottom: 16px;
         }
 
         .proj-section p {
-            font-size: 1.04rem;
+            font-size: 1.16rem;
             line-height: 1.74;
             color: #27272a;
-            margin-bottom: 14px;
+            margin-bottom: 16px;
         }
 
         .proj-section p:last-child {
@@ -105,8 +105,8 @@
             flex-wrap: wrap;
             list-style: none;
             gap: 6px 0;
-            margin: 16px 0 22px;
-            font-size: 0.96rem;
+            margin: 18px 0 24px;
+            font-size: 1.08rem;
         }
 
         .proj-inline-links li {
@@ -117,11 +117,11 @@
         .proj-inline-links li + li::before {
             content: "·";
             color: #a1a1aa;
-            margin: 0 11px;
+            margin: 0 12px;
         }
 
         .proj-media-box {
-            margin-top: 22px;
+            margin-top: 24px;
         }
 
         .proj-video-frame {
@@ -134,14 +134,14 @@
         .proj-video-frame video {
             display: block;
             width: 100%;
-            max-height: 500px;
+            max-height: 520px;
             background: #111113;
         }
 
         .proj-caption {
-            margin-top: 10px;
-            font-size: 0.92rem;
-            line-height: 1.55;
+            margin-top: 12px;
+            font-size: 1.02rem;
+            line-height: 1.58;
             color: #6b7280;
         }
 
@@ -155,11 +155,11 @@
             justify-content: space-between;
             align-items: center;
             gap: 12px;
-            margin-bottom: 10px;
+            margin-bottom: 12px;
         }
 
         .proj-carousel-count {
-            font-size: 0.9rem;
+            font-size: 1.02rem;
             color: #71717a;
             font-variant-numeric: tabular-nums;
         }
@@ -170,13 +170,13 @@
         }
 
         .proj-carousel-btn {
-            padding: 5px 11px;
+            padding: 6px 13px;
             border: 1px solid #e4e4e7;
             border-radius: 5px;
             background: #ffffff;
             color: #3f3f46;
             font: inherit;
-            font-size: 0.88rem;
+            font-size: 0.98rem;
             cursor: pointer;
             transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
         }
@@ -199,7 +199,7 @@
         }
 
         .proj-figure {
-            margin-top: 22px;
+            margin-top: 24px;
         }
 
         .proj-figure img {
@@ -212,23 +212,23 @@
         }
 
         .proj-figure figcaption {
-            margin-top: 9px;
-            font-size: 0.92rem;
-            line-height: 1.55;
+            margin-top: 10px;
+            font-size: 1.02rem;
+            line-height: 1.58;
             color: #6b7280;
         }
 
         .proj-disclosure {
-            margin-top: 22px;
+            margin-top: 24px;
             border-top: 1px solid #eceef2;
-            padding-top: 14px;
+            padding-top: 16px;
         }
 
         .proj-disclosure summary {
             display: inline-flex;
             align-items: center;
-            gap: 8px;
-            font-size: 0.98rem;
+            gap: 9px;
+            font-size: 1.1rem;
             font-weight: 500;
             color: #1d4ed8;
             cursor: pointer;
@@ -255,13 +255,13 @@
         }
 
         .proj-disclosure-body {
-            margin-top: 22px;
+            margin-top: 24px;
         }
 
         .proj-figures-grid {
             display: grid;
             grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 22px;
+            gap: 24px;
         }
 
         .proj-plot-card {
@@ -287,16 +287,16 @@
         }
 
         .proj-plot-card.trajectory img {
-            max-height: 520px;
+            max-height: 540px;
             width: auto;
             max-width: 100%;
             margin: 0 auto;
         }
 
         .proj-plot-card figcaption {
-            margin-top: 9px;
-            font-size: 0.92rem;
-            line-height: 1.55;
+            margin-top: 10px;
+            font-size: 1.02rem;
+            line-height: 1.58;
             color: #52525b;
         }
 
@@ -308,15 +308,15 @@
         .proj-sublist {
             list-style: none;
             display: grid;
-            gap: 8px;
-            margin: 16px 0 22px;
+            gap: 10px;
+            margin: 18px 0 24px;
         }
 
         .proj-sublist li {
             position: relative;
-            padding-left: 16px;
-            font-size: 0.98rem;
-            line-height: 1.6;
+            padding-left: 18px;
+            font-size: 1.1rem;
+            line-height: 1.65;
             color: #3f3f46;
         }
 
@@ -325,27 +325,32 @@
             position: absolute;
             left: 0;
             top: 0.66em;
-            width: 5px;
-            height: 5px;
+            width: 6px;
+            height: 6px;
             border-radius: 50%;
             background: #a1a1aa;
         }
 
         .proj-note {
             border-top: 1px solid #eceef2;
-            padding-top: 26px;
-            font-size: 0.96rem;
-            line-height: 1.65;
+            padding-top: 28px;
+            font-size: 1.08rem;
+            line-height: 1.68;
             color: #52525b;
         }
 
         @media (max-width: 700px) {
             .page-header-clean h1 {
-                font-size: 2.05rem;
+                font-size: 2.25rem;
+            }
+
+            .page-header-clean p,
+            .proj-section p {
+                font-size: 1.1rem;
             }
 
             .proj-section {
-                padding: 32px 0;
+                padding: 34px 0;
             }
 
             .proj-figures-grid {

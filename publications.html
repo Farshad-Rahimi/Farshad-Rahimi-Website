@@ -28,42 +28,42 @@
     </script>
     <style>
         .pub-header {
-            padding-bottom: 28px;
+            padding-bottom: 32px;
         }
 
         .pub-header h1 {
             font-family: 'Source Serif 4', Georgia, serif;
-            font-size: 2.35rem;
+            font-size: 2.75rem;
             font-weight: 600;
-            line-height: 1.18;
+            line-height: 1.16;
             letter-spacing: -0.02em;
             color: #18181b;
-            margin-bottom: 12px;
+            margin-bottom: 14px;
         }
 
         .pub-intro {
-            font-size: 1.06rem;
+            font-size: 1.2rem;
             line-height: 1.72;
             color: #3f3f46;
-            max-width: 680px;
+            max-width: 760px;
         }
 
         .pub-filters {
             display: flex;
             flex-wrap: wrap;
-            gap: 8px 22px;
+            gap: 8px 26px;
             border-bottom: 1px solid #eceef2;
             margin-bottom: 8px;
         }
 
         .pub-filter {
             position: relative;
-            padding: 10px 0 12px;
+            padding: 12px 0 14px;
             border: 0;
             background: transparent;
             color: #6b7280;
             font: inherit;
-            font-size: 0.96rem;
+            font-size: 1.08rem;
             font-weight: 400;
             cursor: pointer;
             transition: color 0.15s ease;
@@ -90,8 +90,8 @@
 
         .pub-filter-count {
             color: #9ca3af;
-            font-size: 0.88rem;
-            margin-left: 3px;
+            font-size: 0.98rem;
+            margin-left: 4px;
             font-variant-numeric: tabular-nums;
         }
 
@@ -101,9 +101,9 @@
 
         .pub-year-group {
             display: grid;
-            grid-template-columns: 76px minmax(0, 1fr);
-            gap: 28px;
-            padding: 32px 0;
+            grid-template-columns: 84px minmax(0, 1fr);
+            gap: 30px;
+            padding: 36px 0;
             border-bottom: 1px solid #eceef2;
         }
 
@@ -116,7 +116,7 @@
         }
 
         .pub-year-heading {
-            font-size: 1.04rem;
+            font-size: 1.18rem;
             font-weight: 500;
             font-variant-numeric: tabular-nums;
             color: #71717a;
@@ -126,7 +126,7 @@
         .pub-entries {
             list-style: none;
             display: grid;
-            gap: 26px;
+            gap: 30px;
         }
 
         .pub-entry[hidden] {
@@ -135,7 +135,7 @@
 
         .pub-entry-title {
             display: inline;
-            font-size: 1.06rem;
+            font-size: 1.2rem;
             font-weight: 500;
             line-height: 1.48;
         }
@@ -153,8 +153,8 @@
         }
 
         .pub-entry-authors {
-            margin-top: 5px;
-            font-size: 0.96rem;
+            margin-top: 6px;
+            font-size: 1.08rem;
             line-height: 1.55;
             color: #52525b;
         }
@@ -165,8 +165,8 @@
         }
 
         .pub-entry-venue {
-            margin-top: 2px;
-            font-size: 0.96rem;
+            margin-top: 3px;
+            font-size: 1.08rem;
             line-height: 1.55;
             color: #3f3f46;
         }
@@ -180,8 +180,8 @@
             flex-wrap: wrap;
             align-items: center;
             list-style: none;
-            margin-top: 8px;
-            font-size: 0.9rem;
+            margin-top: 9px;
+            font-size: 1.02rem;
         }
 
         .pub-entry-links li {
@@ -192,35 +192,16 @@
         .pub-entry-links li + li::before {
             content: "·";
             color: #a1a1aa;
-            margin: 0 9px;
-        }
-
-        .pub-bibtex-btn {
-            padding: 0;
-            border: 0;
-            background: transparent;
-            color: #52525b;
-            font: inherit;
-            cursor: pointer;
-            text-decoration: underline;
-            text-underline-offset: 3px;
-            text-decoration-color: rgba(82, 82, 91, 0.35);
-            transition: color 0.15s ease, text-decoration-color 0.15s ease;
-        }
-
-        .pub-bibtex-btn:hover {
-            color: #18181b;
-            text-decoration-color: #18181b;
-        }
-
-        .pub-bibtex-btn.copied {
-            color: #047857;
-            text-decoration: none;
+            margin: 0 10px;
         }
 
         @media (max-width: 700px) {
             .pub-header h1 {
-                font-size: 2.05rem;
+                font-size: 2.25rem;
+            }
+
+            .pub-intro {
+                font-size: 1.12rem;
             }
 
             .pub-filters {
@@ -229,8 +210,8 @@
 
             .pub-year-group {
                 grid-template-columns: 1fr;
-                gap: 14px;
-                padding: 26px 0;
+                gap: 16px;
+                padding: 28px 0;
             }
 
             .pub-year-heading {
@@ -288,24 +269,22 @@
         <section class="pub-year-group" aria-labelledby="year-2025">
             <h2 id="year-2025" class="pub-year-heading">2025</h2>
             <ol class="pub-entries">
-                <li class="pub-entry" data-topics="learning code" data-type="article" data-key="rahimi2025dynamic" data-year="2025" data-venue="Journal of Control and Decision" data-doi="10.1080/23307706.2025.2532018">
+                <li class="pub-entry" data-topics="learning code">
                     <a class="pub-entry-title" href="https://doi.org/10.1080/23307706.2025.2532018" target="_blank" rel="noopener noreferrer">Dynamic Event-Triggered Fault-Tolerant Control for Nonlinear Systems via Critic Learning</a>
                     <p class="pub-entry-authors"><strong>Farshad Rahimi</strong></p>
-                    <p class="pub-entry-venue"><em>Journal of Control and Decision</em>, 2025</p>
+                    <p class="pub-entry-venue"><em>Journal of Control and Decision</em></p>
                     <ul class="pub-entry-links">
                         <li><a href="https://doi.org/10.1080/23307706.2025.2532018" target="_blank" rel="noopener noreferrer">Paper</a></li>
                         <li><a href="codes.html#dynamic-event-triggered">Code</a></li>
-                        <li><button type="button" class="pub-bibtex-btn">BibTeX</button></li>
                     </ul>
                 </li>
-                <li class="pub-entry" data-topics="learning estimation code" data-type="article" data-key="rahimi2025neural" data-year="2025" data-venue="International Journal of Dynamics and Control" data-doi="10.1007/s40435-024-01536-y">
+                <li class="pub-entry" data-topics="learning estimation code">
                     <a class="pub-entry-title" href="https://link.springer.com/article/10.1007/s40435-024-01536-y" target="_blank" rel="noopener noreferrer">Fault-Tolerant Control for Nonlinear Time-Delay Systems Using Neural Network Observers</a>
                     <p class="pub-entry-authors"><strong>Farshad Rahimi</strong></p>
-                    <p class="pub-entry-venue"><em>International Journal of Dynamics and Control</em>, 13 (2025): Article 33</p>
+                    <p class="pub-entry-venue"><em>International Journal of Dynamics and Control</em></p>
                     <ul class="pub-entry-links">
                         <li><a href="https://link.springer.com/article/10.1007/s40435-024-01536-y" target="_blank" rel="noopener noreferrer">Paper</a></li>
                         <li><a href="codes.html#neural-observer">Code</a></li>
-                        <li><button type="button" class="pub-bibtex-btn">BibTeX</button></li>
                     </ul>
                 </li>
             </ol>
@@ -314,33 +293,30 @@
         <section class="pub-year-group" aria-labelledby="year-2024">
             <h2 id="year-2024" class="pub-year-heading">2024</h2>
             <ol class="pub-entries">
-                <li class="pub-entry" data-topics="learning code" data-type="article" data-key="rahimi2024policy" data-year="2024" data-venue="International Journal of Systems Science" data-doi="10.1080/00207721.2024.2440785">
+                <li class="pub-entry" data-topics="learning code">
                     <a class="pub-entry-title" href="https://doi.org/10.1080/00207721.2024.2440785" target="_blank" rel="noopener noreferrer">An Online Fault-Tolerant Control Approach Based on Policy Iteration Algorithm for Nonlinear Time-Delay Systems</a>
                     <p class="pub-entry-authors"><strong>Farshad Rahimi</strong></p>
-                    <p class="pub-entry-venue"><em>International Journal of Systems Science</em>, 2024</p>
+                    <p class="pub-entry-venue"><em>International Journal of Systems Science</em></p>
                     <ul class="pub-entry-links">
                         <li><a href="https://doi.org/10.1080/00207721.2024.2440785" target="_blank" rel="noopener noreferrer">Paper</a></li>
                         <li><a href="codes.html#policy-iteration">Code</a></li>
-                        <li><button type="button" class="pub-bibtex-btn">BibTeX</button></li>
                     </ul>
                 </li>
-                <li class="pub-entry" data-topics="learning code" data-type="article" data-key="rahimi2024adp" data-year="2024" data-venue="Chaos, Solitons &amp; Fractals" data-url="https://www.sciencedirect.com/science/article/abs/pii/S0960077924010968">
+                <li class="pub-entry" data-topics="learning code">
                     <a class="pub-entry-title" href="https://www.sciencedirect.com/science/article/abs/pii/S0960077924010968" target="_blank" rel="noopener noreferrer">Adaptive Dynamic Programming-Based Fault-Tolerant Control for Nonlinear Time-Delay Systems</a>
                     <p class="pub-entry-authors"><strong>Farshad Rahimi</strong></p>
-                    <p class="pub-entry-venue"><em>Chaos, Solitons &amp; Fractals</em>, 188 (2024): 115544</p>
+                    <p class="pub-entry-venue"><em>Chaos, Solitons &amp; Fractals</em></p>
                     <ul class="pub-entry-links">
                         <li><a href="https://www.sciencedirect.com/science/article/abs/pii/S0960077924010968" target="_blank" rel="noopener noreferrer">Paper</a></li>
                         <li><a href="codes.html#adp-time-delay">Code</a></li>
-                        <li><button type="button" class="pub-bibtex-btn">BibTeX</button></li>
                     </ul>
                 </li>
-                <li class="pub-entry" data-topics="multi-agent" data-type="article" data-key="rahimi2024delays" data-year="2024" data-venue="IET Control Theory &amp; Applications" data-doi="10.1049/cth2.12595">
+                <li class="pub-entry" data-topics="multi-agent">
                     <a class="pub-entry-title" href="https://doi.org/10.1049/cth2.12595" target="_blank" rel="noopener noreferrer">Estimating Tolerable Communication Delays for Distributed Optimization Problems in Control of Heterogeneous Multi-Agent Systems</a>
                     <p class="pub-entry-authors"><strong>Farshad Rahimi</strong>, Reza Mahboobi Esfanjani</p>
-                    <p class="pub-entry-venue"><em>IET Control Theory &amp; Applications</em>, 18.5 (2024): 626–639</p>
+                    <p class="pub-entry-venue"><em>IET Control Theory &amp; Applications</em></p>
                     <ul class="pub-entry-links">
                         <li><a href="https://doi.org/10.1049/cth2.12595" target="_blank" rel="noopener noreferrer">Paper</a></li>
-                        <li><button type="button" class="pub-bibtex-btn">BibTeX</button></li>
                     </ul>
                 </li>
             </ol>
@@ -349,13 +325,12 @@
         <section class="pub-year-group" aria-labelledby="year-2023">
             <h2 id="year-2023" class="pub-year-heading">2023</h2>
             <ol class="pub-entries">
-                <li class="pub-entry" data-topics="learning robotics" data-type="conference" data-key="rahimi2023reinforcement" data-year="2023" data-venue="31st International Conference on Electrical Engineering (ICEE), IEEE" data-url="https://ieeexplore.ieee.org/abstract/document/10334874">
+                <li class="pub-entry" data-topics="learning robotics">
                     <a class="pub-entry-title" href="https://ieeexplore.ieee.org/abstract/document/10334874" target="_blank" rel="noopener noreferrer">A Reinforcement Learning-Based Control Approach for Tracking of Nonlinear Systems: Applied to a Single-Link Manipulator</a>
                     <p class="pub-entry-authors"><strong>Farshad Rahimi</strong>, Sepideh Ziaei, Reza Mahboobi Esfanjani</p>
-                    <p class="pub-entry-venue"><em>31st International Conference on Electrical Engineering (ICEE)</em>, IEEE, 2023</p>
+                    <p class="pub-entry-venue"><em>International Conference on Electrical Engineering (ICEE), IEEE</em></p>
                     <ul class="pub-entry-links">
                         <li><a href="https://ieeexplore.ieee.org/abstract/document/10334874" target="_blank" rel="noopener noreferrer">Paper</a></li>
-                        <li><button type="button" class="pub-bibtex-btn">BibTeX</button></li>
                     </ul>
                 </li>
             </ol>
@@ -364,22 +339,20 @@
         <section class="pub-year-group" aria-labelledby="year-2022">
             <h2 id="year-2022" class="pub-year-heading">2022</h2>
             <ol class="pub-entries">
-                <li class="pub-entry" data-topics="estimation" data-type="article" data-key="rahimi2022unknown" data-year="2022" data-venue="IET Control Theory &amp; Applications" data-doi="10.1049/cth2.12278">
+                <li class="pub-entry" data-topics="estimation">
                     <a class="pub-entry-title" href="https://doi.org/10.1049/cth2.12278" target="_blank" rel="noopener noreferrer">Neighborhood-Based Distributed Robust Unknown Input Observer for Fault Estimation in Nonlinear Networked Systems</a>
                     <p class="pub-entry-authors"><strong>Farshad Rahimi</strong>, Sh. Ahmadpour</p>
-                    <p class="pub-entry-venue"><em>IET Control Theory &amp; Applications</em>, 16.10 (2022): 972–984</p>
+                    <p class="pub-entry-venue"><em>IET Control Theory &amp; Applications</em></p>
                     <ul class="pub-entry-links">
                         <li><a href="https://doi.org/10.1049/cth2.12278" target="_blank" rel="noopener noreferrer">Paper</a></li>
-                        <li><button type="button" class="pub-bibtex-btn">BibTeX</button></li>
                     </ul>
                 </li>
-                <li class="pub-entry" data-topics="estimation multi-agent" data-type="article" data-key="rahimi2022event" data-year="2022" data-venue="AUT Journal of Electrical Engineering" data-url="https://eej.aut.ac.ir/article_4854.html">
+                <li class="pub-entry" data-topics="estimation multi-agent">
                     <a class="pub-entry-title" href="https://eej.aut.ac.ir/article_4854.html" target="_blank" rel="noopener noreferrer">Neighborhood-Based Event-Triggered Distributed Fault Estimation Observer for Multi-Agent Systems</a>
                     <p class="pub-entry-authors"><strong>Farshad Rahimi</strong>, H. Shahi</p>
-                    <p class="pub-entry-venue"><em>AUT Journal of Electrical Engineering</em>, 54.2 (2022): 281–294</p>
+                    <p class="pub-entry-venue"><em>AUT Journal of Electrical Engineering</em></p>
                     <ul class="pub-entry-links">
                         <li><a href="https://eej.aut.ac.ir/article_4854.html" target="_blank" rel="noopener noreferrer">Paper</a></li>
-                        <li><button type="button" class="pub-bibtex-btn">BibTeX</button></li>
                     </ul>
                 </li>
             </ol>
@@ -388,50 +361,45 @@
         <section class="pub-year-group" aria-labelledby="year-2021">
             <h2 id="year-2021" class="pub-year-heading">2021</h2>
             <ol class="pub-entries">
-                <li class="pub-entry" data-topics="estimation" data-type="article" data-key="rahimi2021fault" data-year="2021" data-venue="IEEE Control Systems Letters" data-url="https://ieeexplore.ieee.org/abstract/document/9397783">
+                <li class="pub-entry" data-topics="estimation">
                     <a class="pub-entry-title" href="https://ieeexplore.ieee.org/abstract/document/9397783" target="_blank" rel="noopener noreferrer">A Distributed Fault Estimation Approach for Continuous-Time Nonlinear Networked Systems Subject to Communication Delays</a>
                     <p class="pub-entry-authors"><strong>Farshad Rahimi</strong>, H. Rezaei</p>
-                    <p class="pub-entry-venue"><em>IEEE Control Systems Letters</em>, 6 (2021): 295–300</p>
+                    <p class="pub-entry-venue"><em>IEEE Control Systems Letters</em></p>
                     <ul class="pub-entry-links">
                         <li><a href="https://ieeexplore.ieee.org/abstract/document/9397783" target="_blank" rel="noopener noreferrer">Paper</a></li>
-                        <li><button type="button" class="pub-bibtex-btn">BibTeX</button></li>
                     </ul>
                 </li>
-                <li class="pub-entry" data-topics="estimation" data-type="article" data-key="rahimi2021recursive" data-year="2021" data-venue="Neurocomputing" data-url="https://www.sciencedirect.com/science/article/abs/pii/S0925231220316088">
+                <li class="pub-entry" data-topics="estimation">
                     <a class="pub-entry-title" href="https://www.sciencedirect.com/science/article/abs/pii/S0925231220316088" target="_blank" rel="noopener noreferrer">An Event-Triggered Recursive State Estimation Approach for Time-Varying Nonlinear Complex Networks with Quantization Effects</a>
                     <p class="pub-entry-authors"><strong>Farshad Rahimi</strong>, H. Rezaei</p>
-                    <p class="pub-entry-venue"><em>Neurocomputing</em>, 426 (2021): 104–113</p>
+                    <p class="pub-entry-venue"><em>Neurocomputing</em></p>
                     <ul class="pub-entry-links">
                         <li><a href="https://www.sciencedirect.com/science/article/abs/pii/S0925231220316088" target="_blank" rel="noopener noreferrer">Paper</a></li>
-                        <li><button type="button" class="pub-bibtex-btn">BibTeX</button></li>
                     </ul>
                 </li>
-                <li class="pub-entry" data-topics="estimation multi-agent" data-type="article" data-key="rezaei2021scalable" data-year="2021" data-venue="IEEE Access" data-url="https://ieeexplore.ieee.org/abstract/document/9562519">
+                <li class="pub-entry" data-topics="estimation multi-agent">
                     <a class="pub-entry-title" href="https://ieeexplore.ieee.org/abstract/document/9562519" target="_blank" rel="noopener noreferrer">A Scalable Distributed State Estimation for State-Saturated Systems Subject to Quantization Effects</a>
                     <p class="pub-entry-authors">H. Rezaei, A. Farnam, <strong>Farshad Rahimi</strong>, C. Guillaume</p>
-                    <p class="pub-entry-venue"><em>IEEE Access</em>, 9 (2021): 138724–138733</p>
+                    <p class="pub-entry-venue"><em>IEEE Access</em></p>
                     <ul class="pub-entry-links">
                         <li><a href="https://ieeexplore.ieee.org/abstract/document/9562519" target="_blank" rel="noopener noreferrer">Paper</a></li>
-                        <li><button type="button" class="pub-bibtex-btn">BibTeX</button></li>
                     </ul>
                 </li>
-                <li class="pub-entry" data-topics="multi-agent" data-type="article" data-key="rahimi2021optimization" data-year="2021" data-venue="International Journal of Information and Communication Technology Research" data-url="http://ijict.itrc.ac.ir/article-1-495-en.html">
+                <li class="pub-entry" data-topics="multi-agent">
                     <a class="pub-entry-title" href="http://ijict.itrc.ac.ir/article-1-495-en.html" target="_blank" rel="noopener noreferrer">A Distributed Optimization Approach for Multi-Agent Systems over Delaying Networks</a>
                     <p class="pub-entry-authors"><strong>Farshad Rahimi</strong></p>
-                    <p class="pub-entry-venue"><em>International Journal of Information and Communication Technology Research</em>, 13.4 (2021): 18–27</p>
+                    <p class="pub-entry-venue"><em>International Journal of Information and Communication Technology Research</em></p>
                     <ul class="pub-entry-links">
                         <li><a href="http://ijict.itrc.ac.ir/article-1-495-en.html" target="_blank" rel="noopener noreferrer">Paper</a></li>
-                        <li><button type="button" class="pub-bibtex-btn">BibTeX</button></li>
                     </ul>
                 </li>
-                <li class="pub-entry" data-topics="robotics multi-agent code" data-type="conference" data-key="rahimi2021dual" data-year="2021" data-venue="9th RSI International Conference on Robotics and Mechatronics (ICRoM), IEEE" data-url="https://ieeexplore.ieee.org/abstract/document/9663474">
+                <li class="pub-entry" data-topics="robotics multi-agent code">
                     <a class="pub-entry-title" href="https://ieeexplore.ieee.org/abstract/document/9663474" target="_blank" rel="noopener noreferrer">A Distributed Dual Decomposition Optimization Approach for Coordination of Networked Mobile Robots with Communication Delay</a>
                     <p class="pub-entry-authors"><strong>Farshad Rahimi</strong>, Reza Mahboobi Esfanjani</p>
-                    <p class="pub-entry-venue"><em>9th RSI International Conference on Robotics and Mechatronics (ICRoM)</em>, IEEE, 2021</p>
+                    <p class="pub-entry-venue"><em>RSI International Conference on Robotics and Mechatronics (ICRoM), IEEE</em></p>
                     <ul class="pub-entry-links">
                         <li><a href="https://ieeexplore.ieee.org/abstract/document/9663474" target="_blank" rel="noopener noreferrer">Paper</a></li>
                         <li><a href="ros-simulations.html#simulations">Simulation &amp; Code</a></li>
-                        <li><button type="button" class="pub-bibtex-btn">BibTeX</button></li>
                     </ul>
                 </li>
             </ol>
@@ -440,13 +408,12 @@
         <section class="pub-year-group" aria-labelledby="year-2018">
             <h2 id="year-2018" class="pub-year-heading">2018</h2>
             <ol class="pub-entries">
-                <li class="pub-entry" data-topics="robotics multi-agent" data-type="conference" data-key="rahimi2018predictive" data-year="2018" data-venue="6th RSI International Conference on Robotics and Mechatronics (ICRoM), IEEE" data-url="https://ieeexplore.ieee.org/abstract/document/8657625">
+                <li class="pub-entry" data-topics="robotics multi-agent">
                     <a class="pub-entry-title" href="https://ieeexplore.ieee.org/abstract/document/8657625" target="_blank" rel="noopener noreferrer">Distributed Predictive Control for Formation of Networked Mobile Robots</a>
                     <p class="pub-entry-authors"><strong>Farshad Rahimi</strong>, Reza Mahboobi Esfanjani</p>
-                    <p class="pub-entry-venue"><em>6th RSI International Conference on Robotics and Mechatronics (ICRoM)</em>, IEEE, 2018</p>
+                    <p class="pub-entry-venue"><em>RSI International Conference on Robotics and Mechatronics (ICRoM), IEEE</em></p>
                     <ul class="pub-entry-links">
                         <li><a href="https://ieeexplore.ieee.org/abstract/document/8657625" target="_blank" rel="noopener noreferrer">Paper</a></li>
-                        <li><button type="button" class="pub-bibtex-btn">BibTeX</button></li>
                     </ul>
                 </li>
             </ol>
@@ -486,45 +453,6 @@
                     item.setAttribute('aria-pressed', String(isActive));
                 });
                 applyFilter(button.dataset.filter);
-            });
-        });
-
-        async function copyBibtex(text, button) {
-            if (navigator.clipboard && window.isSecureContext) {
-                await navigator.clipboard.writeText(text);
-            } else {
-                const field = document.createElement('textarea');
-                field.value = text;
-                field.setAttribute('readonly', '');
-                field.style.position = 'fixed';
-                field.style.opacity = '0';
-                document.body.appendChild(field);
-                field.select();
-                document.execCommand('copy');
-                field.remove();
-            }
-
-            button.textContent = 'Copied';
-            button.classList.add('copied');
-            clearTimeout(button._copyTimer);
-            button._copyTimer = setTimeout(() => {
-                button.textContent = 'BibTeX';
-                button.classList.remove('copied');
-            }, 1600);
-        }
-
-        document.querySelectorAll('.pub-bibtex-btn').forEach(button => {
-            button.addEventListener('click', () => {
-                const entry = button.closest('.pub-entry');
-                const title = entry.querySelector('.pub-entry-title').textContent.trim();
-                const authors = entry.querySelector('.pub-entry-authors').textContent.trim();
-                const type = entry.dataset.type === 'conference' ? 'inproceedings' : 'article';
-                const venueField = entry.dataset.type === 'conference' ? 'booktitle' : 'journal';
-                const identifier = entry.dataset.doi
-                    ? `,\n  doi={${entry.dataset.doi}}`
-                    : `,\n  url={${entry.dataset.url}}`;
-                const bibtex = `@${type}{${entry.dataset.key},\n  title={${title}},\n  author={${authors}},\n  ${venueField}={${entry.dataset.venue}},\n  year={${entry.dataset.year}}${identifier}\n}`;
-                copyBibtex(bibtex, button);
             });
         });
     </script>
